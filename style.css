@@ -1,0 +1,11 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #111;
+  color: white;
+}
+
+img {
+  margin: 10px;
+  border-radius: 10px;
+}
